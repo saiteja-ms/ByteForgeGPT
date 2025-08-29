@@ -1,0 +1,18 @@
+{
+  "device": "cuda",
+  "seed": 1337,
+  "vocab_size": 10000,
+  "block_size": 128,
+  "n_layer": 6,
+  "n_head": 8,
+  "n_embd": 512,
+  "dropout": 0.1,
+  "batch_size": 32,
+  "lr": 0.0003,
+  "max_iters": 20000,
+  "eval_interval": 500,
+  "log_interval": 100,
+  "ckpt_path": "checkpoints/ckpt.pt",
+  "vocab_path": "data/vocab.json",
+  "data_path": "data/sample.txt"
+}
